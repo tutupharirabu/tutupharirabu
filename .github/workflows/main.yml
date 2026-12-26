@@ -1,4 +1,4 @@
-name: Generate Snake Animation
+name: Generate Contribution Cards
 
 on:
   # run automatically every 24 hours
@@ -16,13 +16,16 @@ on:
   
 
 jobs:
-  generate-snake-animation:
+  generate-contribution-cards:
     permissions: 
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
     
     steps:
+      - name: Check Out Repository
+        uses: actions/checkout@v4
+
       # generates a snake game from a github user (<github_user_name>) contributions graph, output a svg animation at <svg_out_path>
       - name: Generate GitHub Contribution Grid Snake SVG
         uses: Platane/snk/svg-only@v3
@@ -31,13 +34,54 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?animation_duration=8
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&animation_duration=8
-            dist/github-contribution-grid-snake-static.svg?animation_duration=0
-            dist/github-contribution-grid-snake-dark-static.svg?palette=github-dark&animation_duration=0
-          
-          
+            dist/github-contribution-grid-snake-static.svg
+            dist/github-contribution-grid-snake-dark-static.svg?palette=github-dark
+
+      # snk cannot output a still image, so remove the animation for the reduced-motion files
+      - name: Remove Animation From Static Snake SVG
+        run: sed -i -E 's/animation(-name)?:[^;}]*;?//g' dist/*-static.svg
+
+      # colors match the palettes in scripts/button.mjs
+      - name: Generate Dark Streak Card
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: background=161b22&border=30363d&stroke=30363d&ring=c4a7f5&fire=c4a7f5&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=c4a7f5&sideLabels=e6edf3&dates=9198a1&border_radius=12&date_format=j%20M%5B%20Y%5D&disable_animations=true
+          path: dist/streak-dark.svg
+
+      - name: Generate Light Streak Card
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: background=f6f8fa&border=d1d9e0&stroke=d1d9e0&ring=6b3fb5&fire=6b3fb5&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=6b3fb5&sideLabels=1f2328&dates=59636e&border_radius=12&date_format=j%20M%5B%20Y%5D&disable_animations=true
+          path: dist/streak-light.svg
+
+      # recolor the card made daily by the github-stats-transparent fork, drop its slide-in and trim its 5px margin
+      - name: Restyle Languages Card
+        run: |
+          curl -fsSL --retry 3 -o languages.svg "https://raw.githubusercontent.com/${{ github.repository_owner }}/github-stats-transparent/output/generated/languages.svg"
+          restyle() {
+            sed -E \
+              -e '/^ *(animation-[a-z-]+|transform): .*;$/d' \
+              -e 's/ style="animation-delay: [0-9]+ms;"//' \
+              -e 's/^<svg width="360" height="210"/<svg viewBox="4.5 4.5 351 201" width="351" height="201"/' \
+              -e 's/width: calc\(100% - 10px\)/width: 350px/; s/height: calc\(100% - 10px\)/height: 200px/' \
+              -e 's/calc\(100% - 10px - 32px\)/318px/; s/calc\(100% - 10px - 24px\)/176px/' \
+              -e "s/#00000000/$2/" \
+              -e "s/#8B8B8B22/$3/" \
+              -e "s/rgb\(72, 148, 224\)/$4/" \
+              -e "s/rgb\(135, 135, 135\)/$5/" \
+              -e "s/rgb\(150,150,150\)/$6/" \
+              -e 's/r([xy]): 6px/r\1: 12px/' \
+              languages.svg > "dist/languages-$1.svg"
+          }
+          restyle dark '#161b22' '#30363d' '#c4a7f5' '#e6edf3' '#9198a1'
+          restyle light '#f6f8fa' '#d1d9e0' '#6b3fb5' '#1f2328' '#59636e'
+
+      - name: Generate WakaTime Button
+        run: node scripts/wakatime.mjs
+
       # push the content of <build_dir> to a branch
       # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file> , or as github page
-      - name: Push Snake SVG to Output Branch
+      - name: Push Cards to Output Branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output

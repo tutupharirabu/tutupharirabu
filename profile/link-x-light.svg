@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 36" width="54" height="36" role="img" aria-label="X">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:13px;font-weight:600}
+.key{fill:#6b3fb5}
+.value{fill:#1f2328}
+.line{fill:none;stroke:#6b3fb5;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<rect x="0.5" y="0.5" width="53" height="35" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g transform="translate(12 10) scale(0.6667)"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" class="key"/></g>
+<text x="36" y="22.5" textLength="7.8" lengthAdjust="spacingAndGlyphs" class="value">X</text>
+</svg>

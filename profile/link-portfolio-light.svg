@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 117 36" width="117" height="36" role="img" aria-label="Portfolio">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:13px;font-weight:600}
+.key{fill:#6b3fb5}
+.value{fill:#1f2328}
+.line{fill:none;stroke:#6b3fb5;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<rect x="0.5" y="0.5" width="116" height="35" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g transform="translate(12 10) scale(0.6667)"><path d="M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M2 12h20M12 2c5.5 5.5 5.5 14.5 0 20c-5.5-5.5-5.5-14.5 0-20" class="line"/></g>
+<text x="36" y="22.5" textLength="70.2" lengthAdjust="spacingAndGlyphs" class="value">Portfolio</text>
+</svg>
