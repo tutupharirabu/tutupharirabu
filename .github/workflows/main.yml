@@ -41,7 +41,7 @@ jobs:
       - name: Remove Animation From Static Snake SVG
         run: sed -i -E 's/animation(-name)?:[^;}]*;?//g' dist/*-static.svg
 
-      # colors match the palettes in scripts/button.mjs
+      # colors match the palettes in scripts/card.mjs
       - name: Generate Dark Streak Card
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:

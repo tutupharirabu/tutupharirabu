@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 163 36" width="163" height="36" role="img" aria-label="Board the train">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:13px;font-weight:600}
+.key{fill:#6b3fb5}
+.value{fill:#1f2328}
+.line{fill:none;stroke:#6b3fb5;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<rect x="0.5" y="0.5" width="162" height="35" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g transform="translate(12 10) scale(0.6667)"><path d="M7 3h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2M5 10h14M8.5 13.5h.01M15.5 13.5h.01M8 17l-2 4M16 17l2 4" class="line"/></g>
+<text x="36" y="22.5" textLength="117" lengthAdjust="spacingAndGlyphs" class="value">Board the train</text>
+</svg>

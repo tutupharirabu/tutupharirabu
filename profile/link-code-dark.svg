@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 36" width="148" height="36" role="img" aria-label="Read the code">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:13px;font-weight:600}
+.key{fill:#c4a7f5}
+.value{fill:#e6edf3}
+.line{fill:none;stroke:#c4a7f5;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<rect x="0.5" y="0.5" width="147" height="35" rx="8" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(12 10) scale(0.6667)"><path d="M8 7l-5 5l5 5M16 7l5 5l-5 5M14 4l-4 16" class="line"/></g>
+<text x="36" y="22.5" textLength="101.4" lengthAdjust="spacingAndGlyphs" class="value">Read the code</text>
+</svg>

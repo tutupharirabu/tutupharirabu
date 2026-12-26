@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 907 214" width="907" height="214" role="img" aria-labelledby="t d" xml:space="preserve">
+<title id="t">Stellar Express</title>
+<desc id="d">ASCII drawing of a steam locomotive under a star beside a project card. Stellar Express. A night train through every birthday you've had. Each window shows the astronomy photo NASA published that day. Role: Built solo. Status: Live. Stack: Astro, Three.js.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:14px;white-space:pre}
+.art{font-size:14px}
+.key{fill:#6b3fb5}
+.value{fill:#1f2328}
+.dim{fill:#a5afba}
+.hair{fill:#5f3f9c}
+.title{font-weight:700}
+.rule{fill:none;stroke:#b3a0d6;stroke-width:1.5}
+</style>
+<rect x="0.5" y="0.5" width="906" height="213" rx="15" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="106" y="49.6" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="art hair">@</text>
+<text x="30.4" y="96.4" textLength="168" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@@@@@           @</text>
+<text x="30.4" y="112" textLength="168" lengthAdjust="spacingAndGlyphs" class="art hair">@@    @@           @</text>
+<text x="30.4" y="127.6" textLength="168" lengthAdjust="spacingAndGlyphs" class="art hair">@@    @@    @@     @</text>
+<text x="30.4" y="143.2" textLength="176.4" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@@@@@ @@@@@@@@@@@@</text>
+<text x="30.4" y="158.8" textLength="176.4" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@@@@@ @@@@@@@@@@@@</text>
+<text x="106" y="34" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="art value">*</text>
+<text x="89.2" y="49.6" textLength="134.4" lengthAdjust="spacingAndGlyphs" class="art value">-- --        o O</text>
+<text x="106" y="65.2" textLength="92.4" lengthAdjust="spacingAndGlyphs" class="art value">*         o</text>
+<text x="30.4" y="80.8" textLength="184.8" lengthAdjust="spacingAndGlyphs" class="art value">________         \___/</text>
+<text x="22" y="96.4" textLength="184.8" lengthAdjust="spacingAndGlyphs" class="art value">|        |         | |</text>
+<text x="22" y="112" textLength="184.8" lengthAdjust="spacingAndGlyphs" class="art value">|  [  ]  |   __    | |</text>
+<text x="22" y="127.6" textLength="193.2" lengthAdjust="spacingAndGlyphs" class="art value">|  [__]  |__(  )___| |_</text>
+<text x="22" y="143.2" textLength="193.2" lengthAdjust="spacingAndGlyphs" class="art value">|        |            )</text>
+<text x="22" y="158.8" textLength="193.2" lengthAdjust="spacingAndGlyphs" class="art value">|        |            |</text>
+<text x="22" y="174.4" textLength="201.6" lengthAdjust="spacingAndGlyphs" class="art value">|________|____________|\</text>
+<text x="30.4" y="190" textLength="193.2" lengthAdjust="spacingAndGlyphs" class="art value">(O)(O)    (O)==(O)  \\\</text>
+<text x="255" y="34" textLength="126" lengthAdjust="spacingAndGlyphs" class="value title">Stellar Express</text>
+<path d="M389.4 29.5H885" class="rule"/>
+<text x="255" y="82" textLength="588" lengthAdjust="spacingAndGlyphs" class="value">A night train through every birthday you've had. Each window shows the</text>
+<text x="255" y="102" textLength="336" lengthAdjust="spacingAndGlyphs" class="value">astronomy photo NASA published that day.</text>
+<text x="255" y="150" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="dim">.</text>
+<text x="271.8" y="150" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="key">Role</text>
+<text x="305.4" y="150" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="value">:</text>
+<text x="322.2" y="150" textLength="470.4" lengthAdjust="spacingAndGlyphs" class="dim">........................................................</text>
+<text x="801" y="150" textLength="84" lengthAdjust="spacingAndGlyphs" class="value">Built solo</text>
+<text x="255" y="170" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="dim">.</text>
+<text x="271.8" y="170" textLength="50.4" lengthAdjust="spacingAndGlyphs" class="key">Status</text>
+<text x="322.2" y="170" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="value">:</text>
+<text x="339" y="170" textLength="504" lengthAdjust="spacingAndGlyphs" class="dim">............................................................</text>
+<text x="851.4" y="170" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="value">Live</text>
+<text x="255" y="190" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="dim">.</text>
+<text x="271.8" y="190" textLength="42" lengthAdjust="spacingAndGlyphs" class="key">Stack</text>
+<text x="313.8" y="190" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="value">:</text>
+<text x="330.6" y="190" textLength="420" lengthAdjust="spacingAndGlyphs" class="dim">..................................................</text>
+<text x="759" y="190" textLength="126" lengthAdjust="spacingAndGlyphs" class="value">Astro, Three.js</text>
+</svg>

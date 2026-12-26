@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 171 36" width="171" height="36" role="img" aria-label="Visit the garden">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:13px;font-weight:600}
+.key{fill:#6b3fb5}
+.value{fill:#1f2328}
+.line{fill:none;stroke:#6b3fb5;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<rect x="0.5" y="0.5" width="170" height="35" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g transform="translate(12 10) scale(0.6667)"><path d="M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6M12 9C9 7 10 2 12 2s3 5 0 7M15 12c2-3 7-2 7 0s-5 3-7 0M12 15c3 2 2 7 0 7s-3-5 0-7M9 12c-2 3-7 2-7 0s5-3 7 0" class="line"/></g>
+<text x="36" y="22.5" textLength="124.8" lengthAdjust="spacingAndGlyphs" class="value">Visit the garden</text>
+</svg>

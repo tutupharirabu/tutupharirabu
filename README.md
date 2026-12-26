@@ -17,23 +17,27 @@
 
 ## Selected Work
 
-### [Tandurasa](https://tandurasa.irfanzharauri.com)
+<p>
+  <a href="https://tandurasa.irfanzharauri.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/project-tandurasa-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./profile/project-tandurasa-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./profile/project-tandurasa-dark.svg"><img src="./profile/project-tandurasa-light.svg" width="100%" alt="Tandurasa. Turn a photo of a flower into a 3D one, cross it with others, and arrange a bouquet. Built solo, live. SvelteKit."></picture></a>
+</p>
 
-Turn a photo of a flower into a 3D one, cross it with others, and arrange a bouquet.
+<p align="center">
+  <a href="https://tandurasa.irfanzharauri.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-garden-dark.svg"><img src="./profile/link-garden-light.svg" height="36" alt="Visit the garden"></picture></a> &nbsp;
+  <a href="https://github.com/tutupharirabu/tandurasa"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-code-dark.svg"><img src="./profile/link-code-light.svg" height="36" alt="Read the Tandurasa code"></picture></a>
+</p>
 
-Built solo. [Visit the garden](https://tandurasa.irfanzharauri.com) or [read the code](https://github.com/tutupharirabu/tandurasa).<br><sub>SvelteKit, Cloudflare Workers, D1</sub>
+<p>
+  <a href="https://stellarexpress.irfanzharauri.com/en/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/project-stellar-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./profile/project-stellar-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./profile/project-stellar-dark.svg"><img src="./profile/project-stellar-light.svg" width="100%" alt="Stellar Express. A night train through every birthday you've had. Each window shows the astronomy photo NASA published that day. Built solo, live. Astro, Three.js."></picture></a>
+</p>
 
-### [Stellar Express](https://stellarexpress.irfanzharauri.com/en/)
+<p align="center">
+  <a href="https://stellarexpress.irfanzharauri.com/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-train-dark.svg"><img src="./profile/link-train-light.svg" height="36" alt="Board the train"></picture></a> &nbsp;
+  <a href="https://github.com/tutupharirabu/stellar-express"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-code-dark.svg"><img src="./profile/link-code-light.svg" height="36" alt="Read the Stellar Express code"></picture></a>
+</p>
 
-A night train through every birthday you've had. Each window shows the astronomy photo NASA published that day.
-
-Built solo. [Board the train](https://stellarexpress.irfanzharauri.com/en/) or [read the code](https://github.com/tutupharirabu/stellar-express).<br><sub>Astro, Three.js</sub>
-
-### NyuwunSewu × ShieldPDP
-
-Tests APIs for security holes and exposed personal data, then maps the findings to Indonesia's data protection law (UU PDP) and OWASP ASVS. An AI agent follows up on what the scan finds.
-
-My capstone project, **3rd place at FYEP**. The code is private.<br><sub>FastAPI, React, PostgreSQL, Redis, Celery</sub>
+<p>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/project-nyuwunsewu-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./profile/project-nyuwunsewu-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./profile/project-nyuwunsewu-dark.svg"><img src="./profile/project-nyuwunsewu-light.svg" width="100%" alt="NyuwunSewu × ShieldPDP. Tests APIs for security holes and exposed personal data, then maps the findings to Indonesia's data protection law (UU PDP) and OWASP ASVS. An AI agent follows up on what the scan finds. Capstone project, 3rd place at FYEP. FastAPI, React, PostgreSQL, Redis, Celery."></picture>
+</p>
 
 ## Contributions
 

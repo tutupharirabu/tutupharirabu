@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 351 432" width="351" height="432" role="img" aria-labelledby="t d" xml:space="preserve">
+<title id="t">NyuwunSewu × ShieldPDP</title>
+<desc id="d">ASCII drawing of a shield with a keyhole beside a project card. NyuwunSewu × ShieldPDP. Tests APIs for security holes and exposed personal data, then maps the findings to Indonesia's data protection law (UU PDP) and OWASP ASVS. An AI agent follows up on what the scan finds. Role: Capstone project. Award: 3rd place, FYEP. Stack: FastAPI, React, PostgreSQL, Redis, Celery.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:13px;white-space:pre}
+.art{font-size:13px}
+.key{fill:#6b3fb5}
+.value{fill:#1f2328}
+.dim{fill:#a5afba}
+.hair{fill:#5f3f9c}
+.title{font-weight:700}
+.rule{fill:none;stroke:#b3a0d6;stroke-width:1.5}
+</style>
+<rect x="0.5" y="0.5" width="350" height="431" rx="15" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="163.8" y="43" textLength="62.4" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@@@@@</text>
+<text x="140.4" y="58" textLength="109.2" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@@@@@@@@@@@</text>
+<text x="140.4" y="73" textLength="109.2" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@@    @@@@@</text>
+<text x="140.4" y="88" textLength="109.2" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@      @@@@</text>
+<text x="140.4" y="103" textLength="109.2" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@@    @@@@@</text>
+<text x="148.2" y="118" textLength="93.6" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@    @@@@</text>
+<text x="156" y="133" textLength="78" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@@@@@@@</text>
+<text x="171.6" y="148" textLength="46.8" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@@@</text>
+<text x="187.2" y="163" textLength="15.6" lengthAdjust="spacingAndGlyphs" class="art hair">@@</text>
+<text x="163.8" y="28" textLength="62.4" lengthAdjust="spacingAndGlyphs" class="art value">_.-''-._</text>
+<text x="132.6" y="43" textLength="124.8" lengthAdjust="spacingAndGlyphs" class="art value">.-''        ''-.</text>
+<text x="132.6" y="58" textLength="124.8" lengthAdjust="spacingAndGlyphs" class="art value">|              |</text>
+<text x="132.6" y="73" textLength="124.8" lengthAdjust="spacingAndGlyphs" class="art value">|     .--.     |</text>
+<text x="132.6" y="88" textLength="124.8" lengthAdjust="spacingAndGlyphs" class="art value">|    (    )    |</text>
+<text x="132.6" y="103" textLength="124.8" lengthAdjust="spacingAndGlyphs" class="art value">\     |  |     /</text>
+<text x="140.4" y="118" textLength="109.2" lengthAdjust="spacingAndGlyphs" class="art value">\    |__|    /</text>
+<text x="148.2" y="133" textLength="93.6" lengthAdjust="spacingAndGlyphs" class="art value">\          /</text>
+<text x="156" y="148" textLength="78" lengthAdjust="spacingAndGlyphs" class="art value">`\      /'</text>
+<text x="171.6" y="163" textLength="46.8" lengthAdjust="spacingAndGlyphs" class="art value">`\  /'</text>
+<text x="187.2" y="178" textLength="15.6" lengthAdjust="spacingAndGlyphs" class="art value">\/</text>
+<text x="15" y="214" textLength="163.9" lengthAdjust="spacingAndGlyphs" class="value title">NyuwunSewu × ShieldPDP</text>
+<path d="M186.35 209.5H335.35" class="rule"/>
+<text x="15" y="250" textLength="305.45" lengthAdjust="spacingAndGlyphs" class="value">Tests APIs for security holes and exposed</text>
+<text x="15" y="268" textLength="298" lengthAdjust="spacingAndGlyphs" class="value">personal data, then maps the findings to</text>
+<text x="15" y="286" textLength="298" lengthAdjust="spacingAndGlyphs" class="value">Indonesia's data protection law (UU PDP)</text>
+<text x="15" y="304" textLength="305.45" lengthAdjust="spacingAndGlyphs" class="value">and OWASP ASVS. An AI agent follows up on</text>
+<text x="15" y="322" textLength="149" lengthAdjust="spacingAndGlyphs" class="value">what the scan finds.</text>
+<text x="15" y="358" textLength="7.45" lengthAdjust="spacingAndGlyphs" class="dim">.</text>
+<text x="29.9" y="358" textLength="29.8" lengthAdjust="spacingAndGlyphs" class="key">Role</text>
+<text x="59.7" y="358" textLength="7.45" lengthAdjust="spacingAndGlyphs" class="value">:</text>
+<text x="74.6" y="358" textLength="134.1" lengthAdjust="spacingAndGlyphs" class="dim">..................</text>
+<text x="216.15" y="358" textLength="119.2" lengthAdjust="spacingAndGlyphs" class="value">Capstone project</text>
+<text x="15" y="376" textLength="7.45" lengthAdjust="spacingAndGlyphs" class="dim">.</text>
+<text x="29.9" y="376" textLength="37.25" lengthAdjust="spacingAndGlyphs" class="key">Award</text>
+<text x="67.15" y="376" textLength="7.45" lengthAdjust="spacingAndGlyphs" class="value">:</text>
+<text x="82.05" y="376" textLength="134.1" lengthAdjust="spacingAndGlyphs" class="dim">..................</text>
+<text x="223.6" y="376" textLength="111.75" lengthAdjust="spacingAndGlyphs" class="value">3rd place, FYEP</text>
+<text x="15" y="394" textLength="7.45" lengthAdjust="spacingAndGlyphs" class="dim">.</text>
+<text x="29.9" y="394" textLength="37.25" lengthAdjust="spacingAndGlyphs" class="key">Stack</text>
+<text x="67.15" y="394" textLength="7.45" lengthAdjust="spacingAndGlyphs" class="value">:</text>
+<text x="82.05" y="394" textLength="253.3" lengthAdjust="spacingAndGlyphs" class="dim">..................................</text>
+<text x="29.9" y="412" textLength="305.45" lengthAdjust="spacingAndGlyphs" class="value">FastAPI, React, PostgreSQL, Redis, Celery</text>
+</svg>

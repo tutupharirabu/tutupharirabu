@@ -1,7 +1,5 @@
-// Writes the profile README hero: node scripts/hero.mjs
-import assert from 'node:assert/strict';
-import { mkdirSync, writeFileSync } from 'node:fs';
-import { MONO, button, esc, num, palettes, run, solid, stroke } from './button.mjs';
+// Writes the profile README hero and its link buttons: node scripts/hero.mjs
+import { art, button, card, column, leader, save, solid, stroke } from './card.mjs';
 
 const sections = [
   ['irfan@tutupharirabu', [
@@ -69,40 +67,16 @@ const FACE = [
 ];
 
 function portrait(x, y, cw, step) {
-  const layer = (rows, top, cls) => rows.map((s, i) => run(x, y + (top + i) * step, cw, s, `art ${cls}`));
-  return [...layer(HAIR, 0, 'hair'), ...layer(FACE, FACE_TOP, 'value')];
+  return [...art(HAIR, x, y, cw, step, 'hair'), ...art(FACE, x, y, cw, step, 'value', FACE_TOP)];
 }
 
-// Lines of `cols` characters: {title} rules, blank gaps, or [column, text, class] runs.
+// Lines of `cols` characters: {title} rules, blank gaps and leader rows.
 function info(cols) {
-  const lines = [];
-  sections.forEach(([title, rows], i) => {
-    if (i) lines.push([]);
-    lines.push({ title });
-    for (const [key, value] of rows) {
-      const used = key.length + 3; // ". key:"
-      const inline = used + value.length + 4 <= cols; // space, two dots, space
-      const dots = cols - used - 1 - (inline ? value.length + 1 : 0);
-      const head = [[0, '.', 'dim'], [2, key, 'key'], [used - 1, ':', 'value'], [used + 1, '.'.repeat(dots), 'dim']];
-      const tail = [cols - value.length, value, 'value'];
-      assert(value.length <= cols, `${key} does not fit in ${cols} columns`);
-      if (inline) lines.push([...head, tail]);
-      else lines.push(head, [tail]);
-    }
-  });
-  return lines;
-}
-
-function column(lines, x, y, cw, step, cols) {
-  return lines.flatMap((line, i) => {
-    const base = y + i * step;
-    if (!line.title) return line.map(([col, s, cls]) => run(x + col * cw, base, cw, s, cls));
-    const from = x + (line.title.length + 1) * cw;
-    return [
-      run(x, base, cw, line.title, 'value title'),
-      `<path d="M${num(from)} ${num(base - 4.5)}H${num(x + cols * cw)}" class="rule"/>`,
-    ];
-  });
+  return sections.flatMap(([title, rows], i) => [
+    ...(i ? [[]] : []),
+    { title },
+    ...rows.flatMap(([key, value]) => leader(key, value, cols)),
+  ]);
 }
 
 function desktop() {
@@ -145,26 +119,6 @@ const description = sections
   .map(([title, rows]) => `${title.replace('- ', '')}. ${rows.map(([k, v]) => `${k}: ${v}`).join('. ')}.`)
   .join(' ');
 
-function svg({ width, height, font, artFont, body }, c) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-labelledby="t d" xml:space="preserve">
-<title id="t">Irfan Zharauri, Full-Stack Developer</title>
-<desc id="d">ASCII portrait beside a profile card. ${esc(description)}</desc>
-<style>
-text{font-family:${MONO};font-size:${font}px;white-space:pre}
-.art{font-size:${artFont}px}
-.key{fill:${c.key}}
-.value{fill:${c.value}}
-.dim{fill:${c.dim}}
-.hair{fill:${c.hair}}
-.title{font-weight:700}
-.rule{fill:none;stroke:${c.rule};stroke-width:1.5}
-</style>
-<rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="15" fill="${c.card}" stroke="${c.border}"/>
-${body.filter(Boolean).join('\n')}
-</svg>
-`;
-}
-
 // Link buttons under the card. Icons are drawn on a 24px grid.
 const links = {
   Portfolio: stroke('M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M2 12h20M12 2c5.5 5.5 5.5 14.5 0 20c-5.5-5.5-5.5-14.5 0-20'),
@@ -173,17 +127,13 @@ const links = {
   Email: stroke('M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2M2.5 6.5L12 13l9.5-6.5'),
 };
 
-const out = new URL('../profile/', import.meta.url);
-mkdirSync(out, { recursive: true });
 for (const [label, icon] of Object.entries(links)) {
-  for (const [theme, colors] of Object.entries(palettes)) {
-    writeFileSync(new URL(`link-${label.toLowerCase()}-${theme}.svg`, out), button(label, icon, colors));
-  }
+  save(`link-${label.toLowerCase()}`, (colors) => button(label, icon, colors));
 }
-for (const [prefix, layout] of [['hero', desktop()], ['hero-mobile', mobile()]]) {
-  for (const [theme, colors] of Object.entries(palettes)) {
-    const file = svg(layout, colors);
-    assert(Buffer.byteLength(file) < 40_000, `${prefix}-${theme}.svg is over 40 KB`);
-    writeFileSync(new URL(`${prefix}-${theme}.svg`, out), file);
-  }
+for (const [name, layout] of [['hero', desktop()], ['hero-mobile', mobile()]]) {
+  save(name, (colors) => card({
+    ...layout,
+    title: 'Irfan Zharauri, Full-Stack Developer',
+    desc: `ASCII portrait beside a profile card. ${description}`,
+  }, colors));
 }
