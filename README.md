@@ -36,7 +36,12 @@
 </p>
 
 <p>
-  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/project-nyuwunsewu-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./profile/project-nyuwunsewu-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./profile/project-nyuwunsewu-dark.svg"><img src="./profile/project-nyuwunsewu-light.svg" width="100%" alt="NyuwunSewu × ShieldPDP. Tests APIs for security holes and exposed personal data, then maps the findings to Indonesia's data protection law (UU PDP) and OWASP ASVS. An AI agent follows up on what the scan finds. Capstone project, 3rd place at FYEP. FastAPI, React, PostgreSQL, Redis, Celery."></picture>
+  <a href="https://www.npmjs.com/package/tiksara"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/project-tiksara-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./profile/project-tiksara-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./profile/project-tiksara-dark.svg"><img src="./profile/project-tiksara-light.svg" width="100%" alt="Tiksara. A dev overlay for Vue and Nuxt. It marks every element that overrides your design system's typography and shows the before and after, measured in the browser. Based on Retouche by Damien Schneider, published on npm. TypeScript, Vue, Vite."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/tiksara"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-npm-dark.svg"><img src="./profile/link-npm-light.svg" height="36" alt="Get Tiksara on npm"></picture></a> &nbsp;
+  <a href="https://github.com/tutupharirabu/tiksara"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-code-dark.svg"><img src="./profile/link-code-light.svg" height="36" alt="Read the Tiksara code"></picture></a>
 </p>
 
 ## Contributions

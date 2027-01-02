@@ -41,18 +41,18 @@ const TRAIN = [
   "|________|____________|\\",
   " (O)(O)    (O)==(O)  \\\\\\",
 ];
-const SHIELD = [
-  "         _.-''-._",
-  "     .-''@@@@@@@@''-.",
-  "     |@@@@@@@@@@@@@@|",
-  "     |@@@@@.--.@@@@@|",
-  "     |@@@@(    )@@@@|",
-  "     \\@@@@@|  |@@@@@/",
-  "      \\@@@@|__|@@@@/",
-  "       \\@@@@@@@@@@/",
-  "        `\\@@@@@@/'",
-  "          `\\@@/'",
-  "            \\/",
+const LETTER = [
+  "                  |  / 1",
+  "                  | /",
+  " +--------------+ |/___",
+  " |      @@      |",
+  " |     @@@@     |",
+  " |    @@@@@@    |",
+  " |   @@@  @@@   |",
+  " |  @@@@@@@@@@  |",
+  " | @@@      @@@ |",
+  " +--------------+",
+  "   48px -> 60px",
 ];
 
 // '@' is the mass, every other character is linework.
@@ -73,12 +73,12 @@ const projects = {
     drawing: 'a steam locomotive under a star',
     layers: tones(TRAIN),
   },
-  nyuwunsewu: {
-    title: 'NyuwunSewu × ShieldPDP',
-    text: "Tests APIs for security holes and exposed personal data, then maps the findings to Indonesia's data protection law (UU PDP) and OWASP ASVS. An AI agent follows up on what the scan finds.",
-    rows: [['Role', 'Capstone project'], ['Award', '3rd place, FYEP'], ['Stack', 'FastAPI, React, PostgreSQL, Redis, Celery']],
-    drawing: 'a shield with a keyhole',
-    layers: tones(SHIELD),
+  tiksara: {
+    title: 'Tiksara',
+    text: "A dev overlay for Vue and Nuxt. It marks every element that overrides your design system's typography and shows the before and after, measured in the browser.",
+    rows: [['Based on', 'Retouche by Damien Schneider'], ['Status', 'Published on npm'], ['Stack', 'TypeScript, Vue, Vite']],
+    drawing: 'a framed letter A with an arrow marking its changed size',
+    layers: tones(LETTER),
   },
 };
 
@@ -149,6 +149,7 @@ for (const [name, project] of Object.entries(projects)) {
 const buttons = {
   garden: ['Visit the garden', stroke('M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6M12 9C9 7 10 2 12 2s3 5 0 7M15 12c2-3 7-2 7 0s-5 3-7 0M12 15c3 2 2 7 0 7s-3-5 0-7M9 12c-2 3-7 2-7 0s5-3 7 0')],
   train: ['Board the train', stroke('M7 3h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2M5 10h14M8.5 13.5h.01M15.5 13.5h.01M8 17l-2 4M16 17l2 4')],
+  npm: ['Get it on npm', stroke('M12 3l9 5v8l-9 5l-9-5V8zM3 8l9 5l9-5M12 13v8')],
   code: ['Read the code', stroke('M8 7l-5 5l5 5M16 7l5 5l-5 5M14 4l-4 16')],
 };
 for (const [name, [label, icon]] of Object.entries(buttons)) {

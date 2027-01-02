@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 907 214" width="907" height="214" role="img" aria-labelledby="t d" xml:space="preserve">
+<title id="t">Tiksara</title>
+<desc id="d">ASCII drawing of a framed letter A with an arrow marking its changed size beside a project card. Tiksara. A dev overlay for Vue and Nuxt. It marks every element that overrides your design system's typography and shows the before and after, measured in the browser. Based on: Retouche by Damien Schneider. Status: Published on npm. Stack: TypeScript, Vue, Vite.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:14px;white-space:pre}
+.art{font-size:14px}
+.key{fill:#c4a7f5}
+.value{fill:#e6edf3}
+.dim{fill:#56606b}
+.hair{fill:#a184dc}
+.title{font-weight:700}
+.rule{fill:none;stroke:#6b5a91;stroke-width:1.5}
+</style>
+<rect x="0.5" y="0.5" width="906" height="213" rx="15" fill="#161b22" stroke="#30363d"/>
+<text x="89.2" y="80.8" textLength="16.8" lengthAdjust="spacingAndGlyphs" class="art hair">@@</text>
+<text x="80.8" y="96.4" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@</text>
+<text x="72.4" y="112" textLength="50.4" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@@@</text>
+<text x="64" y="127.6" textLength="67.2" lengthAdjust="spacingAndGlyphs" class="art hair">@@@  @@@</text>
+<text x="55.6" y="143.2" textLength="84" lengthAdjust="spacingAndGlyphs" class="art hair">@@@@@@@@@@</text>
+<text x="47.2" y="158.8" textLength="100.8" lengthAdjust="spacingAndGlyphs" class="art hair">@@@      @@@</text>
+<text x="173.2" y="34" textLength="50.4" lengthAdjust="spacingAndGlyphs" class="art value">|  / 1</text>
+<text x="173.2" y="49.6" textLength="25.2" lengthAdjust="spacingAndGlyphs" class="art value">| /</text>
+<text x="30.4" y="65.2" textLength="184.8" lengthAdjust="spacingAndGlyphs" class="art value">+--------------+ |/___</text>
+<text x="30.4" y="80.8" textLength="134.4" lengthAdjust="spacingAndGlyphs" class="art value">|              |</text>
+<text x="30.4" y="96.4" textLength="134.4" lengthAdjust="spacingAndGlyphs" class="art value">|              |</text>
+<text x="30.4" y="112" textLength="134.4" lengthAdjust="spacingAndGlyphs" class="art value">|              |</text>
+<text x="30.4" y="127.6" textLength="134.4" lengthAdjust="spacingAndGlyphs" class="art value">|              |</text>
+<text x="30.4" y="143.2" textLength="134.4" lengthAdjust="spacingAndGlyphs" class="art value">|              |</text>
+<text x="30.4" y="158.8" textLength="134.4" lengthAdjust="spacingAndGlyphs" class="art value">|              |</text>
+<text x="30.4" y="174.4" textLength="134.4" lengthAdjust="spacingAndGlyphs" class="art value">+--------------+</text>
+<text x="47.2" y="190" textLength="100.8" lengthAdjust="spacingAndGlyphs" class="art value">48px -&gt; 60px</text>
+<text x="255" y="34" textLength="58.8" lengthAdjust="spacingAndGlyphs" class="value title">Tiksara</text>
+<path d="M322.2 29.5H885" class="rule"/>
+<text x="255" y="72" textLength="621.6" lengthAdjust="spacingAndGlyphs" class="value">A dev overlay for Vue and Nuxt. It marks every element that overrides your</text>
+<text x="255" y="92" textLength="621.6" lengthAdjust="spacingAndGlyphs" class="value">design system's typography and shows the before and after, measured in the</text>
+<text x="255" y="112" textLength="67.2" lengthAdjust="spacingAndGlyphs" class="value">browser.</text>
+<text x="255" y="150" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="dim">.</text>
+<text x="271.8" y="150" textLength="67.2" lengthAdjust="spacingAndGlyphs" class="key">Based on</text>
+<text x="339" y="150" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="value">:</text>
+<text x="355.8" y="150" textLength="285.6" lengthAdjust="spacingAndGlyphs" class="dim">..................................</text>
+<text x="649.8" y="150" textLength="235.2" lengthAdjust="spacingAndGlyphs" class="value">Retouche by Damien Schneider</text>
+<text x="255" y="170" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="dim">.</text>
+<text x="271.8" y="170" textLength="50.4" lengthAdjust="spacingAndGlyphs" class="key">Status</text>
+<text x="322.2" y="170" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="value">:</text>
+<text x="339" y="170" textLength="403.2" lengthAdjust="spacingAndGlyphs" class="dim">................................................</text>
+<text x="750.6" y="170" textLength="134.4" lengthAdjust="spacingAndGlyphs" class="value">Published on npm</text>
+<text x="255" y="190" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="dim">.</text>
+<text x="271.8" y="190" textLength="42" lengthAdjust="spacingAndGlyphs" class="key">Stack</text>
+<text x="313.8" y="190" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="value">:</text>
+<text x="330.6" y="190" textLength="369.6" lengthAdjust="spacingAndGlyphs" class="dim">............................................</text>
+<text x="708.6" y="190" textLength="176.4" lengthAdjust="spacingAndGlyphs" class="value">TypeScript, Vue, Vite</text>
+</svg>
