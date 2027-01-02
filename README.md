@@ -18,6 +18,15 @@
 ## Selected Work
 
 <p>
+  <a href="https://www.npmjs.com/package/tiksara"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/project-tiksara-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./profile/project-tiksara-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./profile/project-tiksara-dark.svg"><img src="./profile/project-tiksara-light.svg" width="100%" alt="Tiksara. A dev overlay for Vue and Nuxt. It marks every element that overrides your design system's typography and shows the before and after, measured in the browser. Based on Retouche by Damien Schneider, published on npm. TypeScript, Vue, Vite."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/tiksara"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-npm-dark.svg"><img src="./profile/link-npm-light.svg" height="36" alt="Get Tiksara on npm"></picture></a> &nbsp;
+  <a href="https://github.com/tutupharirabu/tiksara"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-code-dark.svg"><img src="./profile/link-code-light.svg" height="36" alt="Read the Tiksara code"></picture></a>
+</p>
+
+<p>
   <a href="https://tandurasa.irfanzharauri.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/project-tandurasa-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./profile/project-tandurasa-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./profile/project-tandurasa-dark.svg"><img src="./profile/project-tandurasa-light.svg" width="100%" alt="Tandurasa. Turn a photo of a flower into a 3D one, cross it with others, and arrange a bouquet. Built solo, live. SvelteKit."></picture></a>
 </p>
 
@@ -33,15 +42,6 @@
 <p align="center">
   <a href="https://stellarexpress.irfanzharauri.com/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-train-dark.svg"><img src="./profile/link-train-light.svg" height="36" alt="Board the train"></picture></a> &nbsp;
   <a href="https://github.com/tutupharirabu/stellar-express"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-code-dark.svg"><img src="./profile/link-code-light.svg" height="36" alt="Read the Stellar Express code"></picture></a>
-</p>
-
-<p>
-  <a href="https://www.npmjs.com/package/tiksara"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/project-tiksara-mobile-dark.svg"><source media="(max-width: 600px)" srcset="./profile/project-tiksara-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./profile/project-tiksara-dark.svg"><img src="./profile/project-tiksara-light.svg" width="100%" alt="Tiksara. A dev overlay for Vue and Nuxt. It marks every element that overrides your design system's typography and shows the before and after, measured in the browser. Based on Retouche by Damien Schneider, published on npm. TypeScript, Vue, Vite."></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://www.npmjs.com/package/tiksara"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-npm-dark.svg"><img src="./profile/link-npm-light.svg" height="36" alt="Get Tiksara on npm"></picture></a> &nbsp;
-  <a href="https://github.com/tutupharirabu/tiksara"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/link-code-dark.svg"><img src="./profile/link-code-light.svg" height="36" alt="Read the Tiksara code"></picture></a>
 </p>
 
 ## Contributions
